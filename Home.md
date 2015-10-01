@@ -25,4 +25,4 @@ Connection |   Name   | Pin | Pin |   Name    | Connection
            |   GPIO26 |  37 |  38 | GPIO20    | [2] B2
            |      GND |  39 |  40 | GPIO21    | 
 
-An adapter board can be found in [adapter/].
+An adapter board can be found in [adapter/](adapter/).
