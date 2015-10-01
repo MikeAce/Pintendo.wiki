@@ -1,4 +1,4 @@
-# Welcome to the Pintendo wiki!
+# Pintendo - a Project 
 
 Git [GettingStarted](http://git-scm.com/book/en/v2/Getting-Started-Git-Basics) Guide
 
