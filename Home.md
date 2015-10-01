@@ -49,8 +49,8 @@ Name | Pin | Pin | Name
 
 ### SNES Controller
 
-This is the 10 Pin header on the adapter board.
-Connected are two SNES controller [0] and [1].
+This is the 10 Pin header on the adapter board.  
+Connected are two SNES controller [0] and [1].  
 Pin 10 may be soldered to the metal casing of a D-SUB 9 connector.
 
      Name | Pin | Pin | Name
