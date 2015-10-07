@@ -1,5 +1,5 @@
 # Pintendo - the next generation gaming console! :smile:
-|oooo|ooo)
+
 ## Some Help with Git
 * Selection of [GUIs](http://www.git-scm.com/downloads/guis) for Git
 * The Git [GettingStarted](http://git-scm.com/book/en/v2/Getting-Started-Git-Basics) Guide
