@@ -14,8 +14,8 @@ An adapter board can be found in _adapter/_.
                   |      3V3 |   1 |   2 | 5V        |
                   |  I2C_SDA |   3 |   4 | 5V        |
                   |  I2C_SCL |   5 |   6 | GND       | GND
-               STB|   GPIO04 |   7 |   8 | TXD       |
-                  |      GND |   9 |  10 | RXD       |
+               STB|   GPIO04 |   7 |   8 | TXD       | SNES_DATA0
+                  |      GND |   9 |  10 | RXD       | SNES_DATA1
                CLK|   GPIO17 |  11 |  12 | GPIO18    | OE_N
            [1] G0 |   GPIO27 |  13 |  14 | GND       |
                 A |   GPIO22 |  15 |  16 | GPIO23    | B
@@ -24,7 +24,7 @@ An adapter board can be found in _adapter/_.
            [1] G1 | SPI_MISO |  21 |  22 | GPIO25    | D
            [1] R0 |  SPI_CLK |  23 |  24 | SPI_CE0_N | R1 [1]
                   |      GND |  25 |  26 | SPI_CE1_N | B0 [1]
-       SNES_DATA0 |    ID_SD |  27 |  28 | ID_SC     | SNES_DATA1
+                  |    ID_SD |  27 |  28 | ID_SC     |
 <del>[2] G0</del> |   GPIO05 |  29 |  30 | GND       |
 <del>[2] B0</del> |   GPIO06 |  31 |  32 | GPIO12    | <del>R0 [2]</del>
 <del>[2] G1</del> |   GPIO13 |  33 |  34 | GND       |
