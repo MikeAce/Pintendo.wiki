@@ -38,13 +38,13 @@ An adapter board can be found in _adapter/_.
 Name | Pin | Pin | Name
 ----:|:---:|:---:|:----
   R0 |   1 |   2 | G0
-  B0 |   3 |   4 |
+  B0 |   3 |   4 | GND
   R1 |   5 |   6 | G1
-  B1 |   7 |   8 |
+  B1 |   7 |   8 | GND
    A |   9 |  10 | B
    C |  11 |  12 | D
  CLK |  13 |  14 | STB
-OE_N |  15 |  16 |
+OE_N |  15 |  16 | GND
 
 
 ### SNES Controller
@@ -64,8 +64,8 @@ Pin 10 may be soldered to the metal casing of a D-SUB 9 connector.
 The plug of the controller has the following layout:  
 ![](http://rn-wissen.de/wiki/images/f/f6/Snes_controller_pinout.jpg)
  
- Function | Pin | Color
- --------:|:---:|:-----
+ Function | Pin | Wire Color
+ --------:|:---:|:----------
       3V3 |  1  | white
       CLK |  2  | green
     LATCH |  3  | orange
