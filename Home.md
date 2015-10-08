@@ -25,11 +25,11 @@ An adapter board can be found in _adapter/_.
            [1] R0 |  SPI_CLK |  23 |  24 | SPI_CE0_N | R1 [1]
                   |      GND |  25 |  26 | SPI_CE1_N | B0 [1]
                   |    ID_SD |  27 |  28 | ID_SC     |
-<del>[2] G0</del> |   GPIO05 |  29 |  30 | GND       |
-<del>[2] B0</del> |   GPIO06 |  31 |  32 | GPIO12    | <del>R0 [2]</del>
-<del>[2] G1</del> |   GPIO13 |  33 |  34 | GND       |
-<del>[2] R1</del> |   GPIO19 |  35 |  36 | GPIO16    | SNES_CLK
-       SNES_LATCH |   GPIO26 |  37 |  38 | GPIO20    | <del>B1 [2]</del>
+           [2] G0 |   GPIO05 |  29 |  30 | GND       |
+           [2] B0 |   GPIO06 |  31 |  32 | GPIO12    | R0 [2]
+           [2] G1 |   GPIO13 |  33 |  34 | GND       |
+           [2] R1 |   GPIO19 |  35 |  36 | GPIO16    | SNES_CLK
+       SNES_LATCH |   GPIO26 |  37 |  38 | GPIO20    | B1 [2]
                   |      GND |  39 |  40 | GPIO21    | 
 
 
