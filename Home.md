@@ -61,7 +61,7 @@ Pin 10 may be soldered to the metal casing of a D-SUB 9 connector.
 [1] LATCH |   7 |   8 | DATA [1]
      GND  |   9 |  10 | (Shield)
 
-The plug of the controller has the following layout (wire colors of controller and extension cord are of course not identical):
+The plug of the controller has the following layout (wire colors of controller and extension cord are of course not identical):  
 ![](http://rn-wissen.de/wiki/images/f/f6/Snes_controller_pinout.jpg)
 
 
